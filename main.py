@@ -3,11 +3,11 @@ import random
 
 # List of sentences
 sentences = [
-    "Python is very easy to learn",
-    "Practice makes a person perfect",
-    "Typing fast needs regular practice",
-    "Never give up on your goals",
-    "Consistency is the key to success"
+    "Success in life is not just about talent but about hard work, patience, and the willingness to keep improving every single day.",
+    "Learning to code is like learning a new language where practice, consistency, and problem-solving skills help you become better over time.",
+    "The secret to achieving your goals is staying focused, avoiding distractions, and putting in consistent effort even when things get difficult.",
+    "Technology is changing the world rapidly, and those who continuously learn and adapt will always stay ahead in the future.",
+    "Mistakes are an important part of learning because they help us understand what went wrong and how we can do better next time."
 ]
 
 # Function to calculate accuracy
